@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Signal Creative: performance ads for B2B services</title>
-  <meta name="description" content="A performance content agency for coaches, consultants and service businesses. 50 to 100+ new ads a month in a dozen formats, made by real people.">
+  <meta name="description" content="A performance content agency for coaches, consultants and service businesses spending over $30k a month. 50 to 100+ new ads a month in a dozen formats, made by real people.">
   <meta property="og:title" content="Signal Creative: performance ads for B2B services">
   <meta property="og:description" content="50 to 100+ new ads a month for coaches, consultants and service businesses. Real people, real editors, no AI.">
   <meta name="theme-color" content="#ffb6ca">
@@ -29,7 +29,7 @@
     <div class="hero-copy">
       <h1>Ads for businesses that sell on a call.</h1>
       <div class="hero-row">
-        <p>We're a performance content agency for coaches, consultants and service businesses. You get 50 to 100+ new ads every month in a dozen formats, made by real people and real editors. No AI.</p>
+        <p>We're a performance content agency for coaches, consultants and service businesses spending over $30k a month on ads. You get 50 to 100+ new ads every month in a dozen formats, made by real people and real editors. No AI.</p>
         <a class="btn" href="#book">Book a strategy call</a>
       </div>
     </div>
@@ -79,6 +79,13 @@
           <div class="six" id="different"></div>
         </div>
       </div>
+      <div class="market">
+        <h3>Your market is too small for hook swaps.</h3>
+        <div>
+          <p>A supplement brand can get away with new hooks on the same video. Millions of people are interested in supplements, so there's always someone who hasn't seen it.</p>
+          <p>A B2B service might have a few thousand buyers worth reaching. They see the same video again and again, and a new first line won't bring them back. To scale in a market that size, you have to keep feeding the algorithm new formats.</p>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -115,6 +122,7 @@
       <div>
         <details><summary>Do you run the ads too?</summary><p>We make the creative. You get ads that are ready to launch, and we work with your media buyer or in-house team on what to test next.</p></details>
         <details><summary>Do I have to be on camera?</summary><p>It helps, but no. We can use footage you already have, like webinars, podcasts and client calls, or build around formats that don't need you. If you do want to film, we'll guide you through one session that covers a month.</p></details>
+        <details><summary>How much do I need to be spending on ads?</summary><p>Over $30k a month. At that level you have the budget to test this many ads and learn from them. Below it, most of them wouldn't get enough spend to tell you anything.</p></details>
         <details><summary>Why so many ads?</summary><p>Every ad stops working eventually. Testing more ideas in more formats finds the winners sooner and gives you something ready when one wears out.</p></details>
         <details><summary>Is it really no AI?</summary><p>Yes. People write, perform, film and edit every ad we deliver.</p></details>
         <details><summary>I'm not a coach. Is this for me?</summary><p>If someone has to talk to you before they buy, yes. That includes consultants, agencies, professional services and other B2B service businesses.</p></details>
@@ -126,7 +134,7 @@
     <div class="inner">
       <div>
         <h2>Book a strategy call</h2>
-        <p class="intro">Tell us what you sell and we'll email you to set a time. On the call we'll look at the ads you're running now and the formats you haven't tried.</p>
+        <p class="intro">We work with businesses spending over $30k a month on ads. Tell us what you sell and we'll email you to set a time. On the call we'll look at the ads you're running now and the formats you haven't tried.</p>
       </div>
       <form name="strategy-call" method="POST" action="/thank-you.html" data-netlify="true" netlify-honeypot="bot-field">
         <input type="hidden" name="form-name" value="strategy-call">
@@ -138,7 +146,7 @@
           <select name="business-type"><option>Coaching</option><option>Consulting</option><option>Agency services</option><option>Professional services</option><option>Another B2B service</option></select>
         </label>
         <label>Monthly ad spend
-          <select name="ad-spend"><option>Not running ads yet</option><option>Under $10k</option><option>$10k to $50k</option><option>Over $50k</option></select>
+          <select name="ad-spend" required><option value="">Choose one</option><option>Under $30k</option><option>$30k to $50k</option><option>$50k to $100k</option><option>Over $100k</option></select>
         </label>
         <button class="btn" type="submit">Request my call</button>
       </form>
