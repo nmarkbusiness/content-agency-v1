@@ -1,0 +1,4 @@
+# Tells Netlify there is nothing to build: just publish these files.
+[build]
+  publish = "."
+  command = ""
